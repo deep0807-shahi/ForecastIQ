@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+motor
+tensorflow
+numpy
+pandas
+python-jose
+passlib
+httpx
+pydantic
